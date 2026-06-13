@@ -1,0 +1,13 @@
+# Lokalen Terraform-Cache & Plugins ignorieren (wird bei terraform init neu geladen)
+.terraform/
+.terraform.lock.hcl
+
+terraform.tfstate
+terraform.tfstate.backup
+
+
+*.zip
+
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
